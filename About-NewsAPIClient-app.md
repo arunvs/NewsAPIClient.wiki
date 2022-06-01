@@ -10,11 +10,11 @@ package divided into 3 major categories
 2 -  Domain Layer (View model, Model).   
 3 -  Presentation layer  (View).   
 
-3rd party library used :  
-1 - Lottie (Animation). 
-2 - Glide (Image loading and caching). 
-3 - Retrofit (Network communication). 
-4 - Room (Data base management). 
+3rd party library used :    
+1 - Lottie (Animation).   
+2 - Glide (Image loading and caching).   
+3 - Retrofit (Network communication).   
+4 - Room (Data base management).   
 
 additional features -  
 ----------------------  
