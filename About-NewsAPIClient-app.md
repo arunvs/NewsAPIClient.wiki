@@ -7,8 +7,8 @@ This application architected using MVVM+Clean architecture
 package divided into 3 major categories
 
 1 -  Data layer (model).   
-2 -  Domain Layer (View model, Model).   
-3 -  Presentation layer  (View).   
+2 -  Domain Layer (model).   
+3 -  Presentation layer  (View model,view).   
 
 3rd party library used :    
 1 - Lottie (Animation).   
